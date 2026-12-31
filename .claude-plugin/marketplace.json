@@ -1,0 +1,17 @@
+{
+  "name": "decision-pr",
+  "owner": { "name": "teamdoriyo" },
+  "metadata": {
+    "description": "Turn pull requests into a decision record you can grade later: who decided, why, and how you'll know it was wrong.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "decision-pr",
+      "source": "./plugins/decision-pr",
+      "description": "Tiered PR templates for AI-assisted work that record each decision, its evidence, who made it (user / AI / third-party), a falsifiable signal, a revisit date, and a retrospective.",
+      "version": "0.1.0",
+      "keywords": ["pull-request", "decision-log", "retrospective", "ai-pair-programming", "adr"]
+    }
+  ]
+}
