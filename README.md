@@ -14,6 +14,8 @@ Because `Who` takes only three values, you can later collect just your own decis
 
 ## Install
 
+The whole skill is one file: [`SKILL.md`](plugins/decision-pr/skills/decision-pr/SKILL.md). Either copy it to `~/.claude/skills/decision-pr/SKILL.md` (any agent that reads `SKILL.md` files works), or install it as a Claude Code plugin:
+
 ```
 /plugin marketplace add teamdoriyo/decision-pr
 /plugin install decision-pr@decision-pr
@@ -33,7 +35,7 @@ For retrospectives: "run a PR retro" — it finds merged PRs past their revisit 
 | 2 · normal | behavior or UI changes |
 | 3 · high-stakes | hard to undo; production data, auth, security, money, vendors; or more than one real option |
 
-See [`plugins/decision-pr/skills/decision-pr/templates`](plugins/decision-pr/skills/decision-pr/templates).
+The templates are at the end of `SKILL.md`.
 
 ---
 

@@ -17,15 +17,15 @@ Take the first row that matches.
 
 | Tier | When | Template |
 |---|---|---|
-| 3 · high-stakes | Hard to undo; touches production data, schema, auth, security, personal data, money, or an external vendor; or there was more than one real option | [templates/high.md](templates/high.md) |
-| 2 · normal | Behavior or UI changes (feature, bug fix) | [templates/normal.md](templates/normal.md) |
-| 1 · simple | Everything else: typo, copy, config value, dependency bump, docs | [templates/simple.md](templates/simple.md) |
+| 3 · high-stakes | Hard to undo; touches production data, schema, auth, security, personal data, money, or an external vendor; or there was more than one real option | [Tier 3](#tier-3--high-stakes) |
+| 2 · normal | Behavior or UI changes (feature, bug fix) | [Tier 2](#tier-2--normal) |
+| 1 · simple | Everything else: typo, copy, config value, dependency bump, docs | [Tier 1](#tier-1--simple) |
 
 The first line of the body names the tier. Write in the language the user works in; translate headings, keep the structure.
 
 ## 2. Fill the template
 
-Every heading in the chosen template is required. Write "none" rather than deleting one.
+Copy the tier's template from [Templates](#templates) below. Every heading in it is required. Write "none" rather than deleting one.
 
 **Decisions table (tier 3):** one row per decision, including the small ones the AI made on its own (error codes, defaults, failure behavior). `Who` takes exactly one value, so the user's decisions can be collected later:
 
@@ -79,3 +79,82 @@ When asked for a retro, or when a PR's revisit date has passed:
 | Only the chosen option described | Options table with the dropped ones and why |
 | Risks noted without a way to know they happened | `Wrong if` with a threshold, plus a Revisit date |
 | Tier 3 template on a typo fix | Pick the tier first; tier 1 is two lines |
+
+## Templates
+
+### Tier 1 · simple
+
+````markdown
+Tier: 1 · simple
+
+## What
+<!-- one or two lines -->
+
+## Verified
+<!-- how you checked it, one line -->
+````
+
+### Tier 2 · normal
+
+````markdown
+Tier: 2 · normal
+
+## Request / problem
+<!-- who asked for what, or what was broken -->
+
+## What changed
+<!-- in terms of what users or callers see -->
+
+## Before / after
+<!-- screenshots or example output; "none" if nothing visible changed -->
+
+## Verified
+-
+
+## Not verified
+<!-- "none" if nothing; e.g. not tested against the real service -->
+
+## How to undo
+<!-- e.g. revert this PR, turn off flag X -->
+
+## Learned
+<!-- one line, optional -->
+````
+
+### Tier 3 · high-stakes
+
+````markdown
+Tier: 3 · high-stakes
+
+## Problem
+<!-- what is wrong, and why now -->
+
+## Options
+| Option | Gains | Costs | Outcome |
+|---|---|---|---|
+|  |  |  | chosen / dropped: why |
+
+## Decisions
+<!-- one row per decision. Who: user / AI / third-party, nothing else -->
+| Decision | Evidence | Who |
+|---|---|---|
+|  |  |  |
+
+## What changed
+
+## Before / after
+
+## Verified / not verified
+
+## Risk and rollback
+<!-- impact on production, data, users; the steps to undo -->
+
+## Wrong if
+<!-- an observable signal, e.g. "429s exceed 1% of logins in week one" -->
+
+## Revisit
+<!-- YYYY-MM-DD -->
+
+## Retrospective
+<!-- left empty now; added as a PR comment on the revisit date -->
+````
