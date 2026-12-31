@@ -17,7 +17,7 @@ Because `Who` takes only three values, you can later collect just your own decis
 The whole skill is one file: [`SKILL.md`](plugins/decision-pr/skills/decision-pr/SKILL.md). Either copy it to `~/.claude/skills/decision-pr/SKILL.md` (any agent that reads `SKILL.md` files works), or install it as a Claude Code plugin:
 
 ```
-/plugin marketplace add teamdoriyo/decision-pr
+/plugin marketplace add kongom2/decision-pr
 /plugin install decision-pr@decision-pr
 ```
 

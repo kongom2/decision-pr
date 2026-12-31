@@ -1,7 +1,8 @@
 {
   "name": "decision-pr",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Tiered PR templates for AI-assisted work that record each decision, its evidence, who made it (user / AI / third-party), a falsifiable signal, a revisit date, and a retrospective.",
-  "author": { "name": "teamdoriyo" },
+  "author": { "name": "kongom2" },
   "keywords": ["pull-request", "decision-log", "retrospective", "ai-pair-programming", "adr"]
 }

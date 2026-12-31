@@ -1,6 +1,6 @@
 {
   "name": "decision-pr",
-  "owner": { "name": "teamdoriyo" },
+  "owner": { "name": "kongom2" },
   "metadata": {
     "description": "Turn pull requests into a decision record you can grade later: who decided, why, and how you'll know it was wrong.",
     "version": "0.1.0"
